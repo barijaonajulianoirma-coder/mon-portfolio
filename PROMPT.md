@@ -11,7 +11,7 @@
 - Projets universitaires : relations entre variables économiques par modèles économétriques ; traitement de données avec R, Python, Excel ; études et rapports d’analyse.
 - Objectif professionnel et centres d’intérêt (analyse des données, économie et développement, lecture, basket, football).
 
-**Contact.** WhatsApp +261 32 54 397 90 (lien wa.me/261325439790 avec message prérempli), e-mail barijaonajulianoirma@gmail.com, téléphone 032 79 644 94, Lazaret-Sud, Antsiranana. Bouton WhatsApp dans l’en-tête, le hero, la section contact et en bouton flottant.
+**Contact.** WhatsApp Orange +261 32 79 64 494 (wa.me/261327964494) et YAS +261 38 55 87 118 (wa.me/261385587118), message prérempli, e-mail barijaonajulianoirma@gmail.com, téléphone 032 79 64 494, Lazaret-Sud, Antsiranana. Bouton WhatsApp dans l’en-tête, le hero, la section contact et en bouton flottant.
 
 **Photo.** Utilise ma photo du CV (assets/photo.jpg) dans le hero, cadrée en arche, avec un badge « Antsiranana, Madagascar ».
 

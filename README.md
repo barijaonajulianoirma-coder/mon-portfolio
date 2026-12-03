@@ -23,6 +23,6 @@ Dépôt : https://github.com/barijaonajulianoirma-coder/mon-portfolio
 - Photo : remplacez `assets/photo.jpg` (idéalement une photo plus grande, 1000 px de large ou plus)
 - Image de partage : `assets/og-image.jpg` (1200 × 630)
 - CV : remplacez `assets/CV_BARIJAONA_Juliano_Irma.pdf`
-- Numéro WhatsApp : cherchez `261325439790` dans `index.html`
+- Numéros WhatsApp : Orange `261327964494`, YAS `261385587118` (liens wa.me dans `index.html`)
 
 `PROMPT.md` contient le prompt complet pour régénérer ou faire évoluer le site avec une IA.
